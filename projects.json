@@ -1,0 +1,1828 @@
+[
+  {
+    "id": "play",
+    "name": "VIDEOJUEGOS",
+    "subtitle": "",
+    "desc": "",
+    "color": "#ffd84f",
+    "ink": "#172a1e",
+    "image": "images/videojuegos_closed.png",
+    "openImage": "images/videojuegos_open.png",
+    "symbol": "✳",
+    "cards": [
+      {
+        "id": "apagon",
+        "title": "APAGÓN",
+        "kind": "SERIOUS GAME",
+        "year": "2026",
+        "tag": "CO-OP / NARRATIVE",
+        "desc": "Una aventura gráfica cooperativa sobre bienestar digital en preadolescentes.",
+        "visual": "radial-gradient(circle at 50% 48%,#f5edc6 0 10%,#f0aa6d 11% 26%,#bd5d54 27% 48%,#09274b 49% 100%)",
+        "ink": "#fff4d5",
+        "mark": "AP",
+        "detail": "APAGÓN es una aventura gráfica que aborda problemáticas de bienestar digital. Diseñado para que chicos de 8 a 11 años jueguen junto a adultos de confianza, a través de una experiencia compartida.",
+        "role": "Game concept · UX/UI · Narrative Design",
+        "status": "Playable prototype",
+        "image": "images/projects/apagon.png",
+        "imageAlt": "Apagon",
+        "caseStudy": {
+          "role": "Game concept · UX/UI · Narrative Design",
+          "year": "2026",
+          "status": "Playable prototype",
+          "duration": "Historias de una semana de juego",
+          "team": "Brenda Burgoa, Agustin Pontura, Matias Somonte",
+          "platform": "Multiplataforma",
+          "disciplines": "Game concept · UX/UI · Narrative design",
+          "heroImage": "images/projects/apagon/hero.png",
+          "heroAlt": "Imagen principal de Apagón",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "APAGÓN es una aventura gráfica que aborda problemáticas de bienestar digital. Diseñado para que chicos de 8 a 11 años jueguen junto a adultos de confianza, a través de una experiencia compartida.",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Mi responsabilidad",
+                  "text": "Game concept · UX/UI · Narrative design"
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "**¿Cómo podríamos crear experiencias significativas sobre el bienestar infantil a través del juego?**\n\nLa idea central era resolver cómo abordar temas relacionados con el bienestar de niños y niñas de 8 a 11 años sin recurrir a contenidos educativos tradicionales que se sientan como una obligación.",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Personas involucradas",
+                  "text": "APAGÓN reúne a dos públicos: niños de entre 8 y 11 años, que son los protagonistas, y adultos que participan junto a ellos. La experiencia está diseñada en torno al juego compartido, lo que brinda a ambas generaciones la oportunidad de formar parte de una misma narrativa."
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/apagon/hijo.png",
+                  "alt": "",
+                  "caption": "Bauti y su padre son parte del mismo equipo."
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & Discovery",
+              "intro": "¿Cómo un juego puede ser screen time friendly, en una edad en la que a los chicos les cuesta soltar el dispositivo?",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "quote": "La tecnología no es el problema. El problema es el lugar que ocupa en nuestras vidas.",
+                  "author": "Agustin Dellepiane, psicólogo especializado en ludopatías"
+                },
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "5 entrevistas",
+                      "text": "Una docente de inicial, un psicólogo clínico (asesor del proyecto), una consultora de negocio, un psicólogo y padre, y una psicopedagoga forense.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "Encuesta (Investigación Cuantitativa)",
+                      "text": "La encuesta invalidó una hipótesis, la del concepto original: **\"A los padres de chicos de 3–6 años les cuesta cortar la pantalla\",** y ese dolor diario es lo que resolvía el producto. En la franja de 4 a 6 la dificultad reportada fue baja. Había algo de tensión, pero no el \"drama diario\". Luego respaldo la hipótesis: **\"Nuestro usuario real son preadolescentes de 11–13 con consumo problemático.\"** Lo que sostiene el 11–13 son tres entrevistas a profesionales que coincidieron sin conocerse, más la señal de la mentora.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "Benchmark de productos existentes.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "title": "Lo que encontramos",
+                  "text": "- Los adultos no están presentes en el mundo digital de los chicos, y a los padres les cuesta poner límites. \n- Sacar el dispositivo de golpe es difícil. El asesor clínico recomendó hacerlo de forma progresiva.\n- Una docente objetó que un cierre automático obliga al chico, pero no le enseña a parar.\n- Los chicos aceptan los finales que tienen lógica dentro de la historia.\n- Las respuestas preliminares de las encuestas mostraban que cuesta más soltar el dispositivo a mayor edad.\n"
+                },
+                {
+                  "type": "text",
+                  "title": "Lo que decidimos",
+                  "text": "- El adulto juega una parte de la historia en su celular, en vez de controlar desde afuera.\n- Cierre gradual: baja la música y el juego se despide solo.\n- Posicionamiento honesto: \"diseñado para no engancharte\", no \"enseña a regular\".\n- Pasamos de primera infancia a preadolescentes y rehicimos gameplay y estética."
+                }
+              ]
+            },
+            {
+              "id": "solution",
+              "title": "The Solution",
+              "intro": "",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Cooperatividad",
+                  "text": "El adulto también participa. Las pistas para resolver los misterios del niño llegan al teléfono del adulto, lo que obliga a ambos a comunicarse para avanzar (el adulto se vuelve el hint-system). También estamos explorando una versión asíncrona que espera hasta 24 horas a que el adulto intervenga, sin llegar nunca a bloquear el desarrollo de la historia."
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/apagon/1.png",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "text",
+                  "title": "Cierre Gradual",
+                  "text": "Retirar un dispositivo de forma abrupta resulta difícil; por ello, nuestro asesor clínico recomendó un proceso paulatino. La música disminuye gradualmente y el juego se despide por sí solo, evitando un corte repentino en el momento de mayor intensidad."
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/apagon/2.png",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "text",
+                  "title": "Diseño Anti Dark Patterns",
+                  "text": "No incluye cajas de botín (*loot boxes*), no existe la posibilidad de perder, no hay chat con desconocidos y la moneda virtual sirve únicamente para adquirir elementos estéticos. **No prometemos que el juego enseñe autorregulación, pero sí podemos garantizar que no genera dependencia.**"
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/apagon/3.png",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "El concepto original era  un juego de cuidar mascotas para chicos de 3 a 6 años, con cierre automático de sesión como diferencial.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/apagon/before.jfif",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "text",
+                  "title": "Y al final, llegamos a Apagón como es ahora.",
+                  "text": ""
+                },
+                {
+                  "type": "video",
+                  "url": "https://www.youtube.com/watch?v=BNEQctLzYdY&t=6s",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "- **Validar al usuario antes de desarrollar el juego. **Nuestra hipótesis inicial era que los padres de niños de 3 a 6 años tenían dificultades diarias para lograr que sus hijos dejaran de usar pantallas. Sin embargo, nuestra encuesta reveló que, en ese grupo de edad, el conflicto es mínimo; por ello, cambiamos el público objetivo y, en consecuencia, la mecánica de juego, la estética y el modelo de negocio.\n- **Diseñar pensando en los síntomas, no en una etiqueta.** Nuestro asesor clínico nos explicó que los padres casi nunca llegan mencionando una «adicción a las pantallas»; más bien, acuden por problemas relacionados con el sueño, reacciones de abstinencia o dificultades escolares, y la conexión con la tecnología surge más tarde.\n- **Los padres son tan importantes como los niños.** Si no se trabaja con los padres, estos síntomas no desaparecen; por eso, los adultos pasaron a formar parte de la narrativa, aunque con un papel secundario, dado que disponen de poco tiempo.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#171a38"
+        }
+      },
+      {
+        "id": "fulbo",
+        "title": "FULBO GALAXY",
+        "kind": "",
+        "year": "2020 - Actualidad",
+        "tag": "",
+        "desc": "Un universo futbolero con identidad propia.",
+        "visual": "linear-gradient(140deg,#f6c85c,#f77b52 55%,#713c88)",
+        "ink": "#321d48",
+        "mark": "FG",
+        "detail": "Un concepto de juego que explora el cruce entre cultura futbolera, humor y universos fantásticos.",
+        "role": "UX - UI Design",
+        "status": "",
+        "caseStudy": {
+          "role": "UX - UI Design",
+          "year": "2020 - Actualidad",
+          "status": "",
+          "duration": "[Completar duración]",
+          "team": "[Completar equipo]",
+          "platform": "WEBGL - MOBILE",
+          "disciplines": "",
+          "heroImage": "images/projects/fulbo/10.png",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Fulbo Stars es un videojuego de fútbol arcade que prioriza la diversión, el humor y lo bizarro por encima del realismo o la sofisticación técnica. La propuesta busca ofrecer una experiencia de fútbol descontracturada, exagerada y entretenida.",
+              "blocks": []
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "**El principal desafío era construir una experiencia que transmitiera la personalidad de Fulbo Stars sin depender de mecánicas excesivamente complejas ni de un alto nivel de sofisticación técnica.**\n\nLa propuesta necesitaba diferenciarse de los simuladores tradicionales y encontrar su propio lenguaje: una combinación de fútbol arcade, humor y situaciones deliberadamente absurdas.\n\nDesde UX/UI, el desafío consistía en traducir esa identidad en una experiencia digital clara, intuitiva y visualmente reconocible, que permitiera a los jugadores concentrarse en lo más importante: divertirse.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/fulbo/2.png",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "Explorar el universo del fútbol arcade y sus posibilidades.\n\nLa etapa de exploración se centró en investigar videojuegos del género y analizar diferentes formas de representar el fútbol desde una perspectiva más lúdica.\n\nEntre las principales referencias estuvieron:\n- Mario Strikers: por su aproximación exagerada y arcade al fútbol.\n- Arcade clásico: por su foco en la inmediatez y la diversión.\n- Memes y cultura futbolera argentina: como fuente de inspiración para construir una identidad cercana, irreverente y reconocible.\n\nEsta exploración ayudó a establecer una dirección: crear una experiencia accesible incluso para quienes no tienen conocimientos profundos de fútbol.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "Una experiencia arcade con personalidad propia.\n\nLa solución fue desarrollar una interfaz que acompañara el carácter exagerado y caricaturesco del videojuego, sin perder claridad ni facilidad de uso.\n\nMi trabajo como UX/UI Designer abarcó diferentes puntos de contacto de la experiencia:\n- Menús principales y navegación.\n- Selección de personajes y equipos.\n- HUD e información durante los partidos.\n- Pantallas de resultados y estadísticas.\n- Tutoriales y onboarding.\n- Diseño visual de componentes e interfaces.\n\nLa dirección visual apostó por colores, personajes y elementos gráficos exagerados, reforzando la identidad del juego y diferenciándolo de las propuestas de fútbol más convencionales.",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Decisiones de diseño",
+                  "text": "- Minimalismo en los controles: La experiencia, a diferencia del FIFA o del PES, es super casual, ya que el producto podía ser utilizado tanto en sesiones cortas, como en fiestas (party game).\n-  Personalización del equipo. Se iba conformando un equipo con personajes que al usuario le gusten, con sus poderes y sus habilidades particulares."
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "Del concepto a una interfaz integrada en el juego.\n\nEl proceso comenzó una vez definidas las mecánicas y la estructura general del videojuego.\n\n1. **Exploración:** análisis de referencias y definición de la dirección visual.\n2.** UX/UI design:** diseño de las interfaces y los flujos de navegación en Figma.\n3. **Visual design: **creación y preparación de assets gráficos en Illustrator y Photoshop.\n4.** Implementation:** integración de las interfaces y recursos visuales en Unity.\n5.** Iteration:** ajustes y evolución de la identidad visual a lo largo del desarrollo.\n\nEl proceso permitió trabajar sobre la interfaz como parte integral del videojuego, y no como una capa visual independiente.",
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/fulbo/4.jfif",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fulbo/5.jpg",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fulbo/6.jpg",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fulbo/7.png",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fulbo/8.png",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fulbo/9.jpg",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "Un universo futbolero pensado para jugar y divertirse.\n\nEl resultado es una experiencia arcade que combina diferentes modalidades de juego:\n- Partidos por equipos.\n- Torneos.\n- Modo individual contra la computadora.",
+              "blocks": []
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "De una idea original a un videojuego jugable y presentado al público.\n\nFulbo Stars evolucionó desde su concepto inicial hasta convertirse en un producto jugable con presencia en distintas instancias de exhibición y validación.\n\nEntre sus principales hitos:\n- Desarrollo de un prototipo funcional.\n- Presentación en FUTCON y otros eventos de gaming y cultura futbolera.\n- Pruebas con jugadores.\n- Generación de interés por parte de potenciales inversores.\n- Lanzamiento de una versión pública en itch.io.\n\nEstas instancias permitieron llevar el proyecto más allá del desarrollo interno, ponerlo en contacto con jugadores y explorar oportunidades para su crecimiento.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Diseñar una experiencia a partir de una idea creativa.\n\nFulbo Stars fue una oportunidad para trabajar en la transformación de una idea creativa en un producto digital interactivo.\n\nUno de los principales aprendizajes fue entender cómo las decisiones de UX/UI pueden contribuir a construir la personalidad de un videojuego y reforzar su propuesta de valor.\n\nEl proyecto también permitió explorar el diseño de interfaces dentro de un entorno de desarrollo de videojuegos, integrando diseño visual, experiencia de usuario e implementación en Unity.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#27337d"
+        },
+        "image": "images/projects/fulbo/1.png",
+        "imageAlt": "fulbo stars"
+      },
+      {
+        "id": "kekspace",
+        "title": "Kekspace",
+        "kind": "",
+        "year": "2024",
+        "tag": "WEB GAME",
+        "desc": "Un MMORPG para fans de Pepe",
+        "visual": "linear-gradient(135deg,#7ee2d0,#b9e8a1)",
+        "ink": "#1d5c58",
+        "mark": "?",
+        "detail": "Una trivia web dinámica conectada a una base de preguntas y herramientas de administración de contenido.",
+        "role": "UX/UI ",
+        "status": "Developed",
+        "caseStudy": {
+          "role": "UX/UI ",
+          "year": "2024",
+          "status": "Developed",
+          "duration": "[Completar duración]",
+          "team": "[Completar equipo]",
+          "platform": "Web",
+          "disciplines": "UX/UI · Front-end · Game systems",
+          "heroImage": "images/projects/kekspace/2.gif",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Un mundo virtual para reunir a una comunidad alrededor de Pepe.\n\nKekspace es un MMORPG impulsado por los creadores de Pepe Coin, concebido como un espacio virtual donde los fans de Pepe pudieran reunirse, explorar e interactuar.\n\nEl proyecto buscaba llevar una comunidad que ya existía en internet hacia un mundo digital compartido, combinando exploración, personalización de avatares, actividades y funcionalidades sociales.\n\nMi trabajo se centró en diseñar la experiencia de usuario y las interfaces que conectaban el mundo virtual con su comunidad, transformando la identidad cultural de Pepe en una experiencia digital interactiva.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/1.gif",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "**¿Cómo transformar una comunidad online en un mundo virtual compartido?**\n\nKekspace partía de una comunidad preexistente: los fans de Pepe Coin. El desafío era ofrecerles algo más que un espacio de comunicación tradicional: un mundo donde pudieran encontrarse, interactuar y construir nuevas experiencias juntos.\n\nLa experiencia necesitaba conectar dos dimensiones:\n- El mundo virtual: exploración, avatares, actividades y funcionalidades propias de un MMORPG.\n- La comunidad: comunicación, participación e interacción entre usuarios.\nEl reto de diseño consistía en traducir estas necesidades en una experiencia coherente, accesible desde el navegador y con una identidad visual que resultara familiar para su audiencia.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/4.webp",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "Inspirarse en la cultura de internet y los mundos virtuales.\n\nLa exploración del producto tomó como referencia diferentes universos digitales y comunidades online.\n\nEntre las principales inspiraciones estuvieron:\n- Habbo Hotel: por su enfoque social, los espacios compartidos y la interacción entre usuarios.\n- Internet meme culture: por su lenguaje visual, códigos compartidos y sentido de comunidad.\n- Pepe the Frog y Pepe Coin: como núcleo cultural e identitario del proyecto.\nEl mundo contemplaba diferentes posibilidades de interacción: explorar zonas, personalizar avatares, comunicarse con otros jugadores, participar en actividades y acceder a una economía virtual.\n\nEstas referencias ayudaron a orientar una experiencia que debía sentirse como una extensión natural de la comunidad que le daba origen.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "Un ecosistema digital que conecta juego, identidad y comunidad.\n\nLa solución fue diseñar una experiencia que integrara las funcionalidades sociales y de personalización dentro del universo de Kekspace.\n\nMi trabajo de UX/UI abarcó diferentes módulos:\n- Dashboard: centro de acceso a la actividad y funcionalidades.\n- Chats: comunicación pública y privada entre usuarios.\n- Goals: objetivos y participación comunitaria.\n- Active Users: visibilidad de la actividad del mundo.\n- Missions: actividades y desafíos para los jugadores.\n- Avatar Customizer: personalización de la identidad visual de cada usuario.\n- Login: acceso a la plataforma.\n- Settings: configuración y gestión de preferencias.\nEl objetivo era que cada funcionalidad contribuyera a una experiencia integrada, donde los usuarios pudieran construir su identidad, relacionarse con otros y participar del universo virtual.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/5.PNG",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/6.webp",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/7.png",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "El proceso comenzó con una estructura y requerimientos definidos por el cliente. A partir de ese punto, trabajé sobre referencias visuales y prototipos para traducir las necesidades del producto en interfaces concretas.",
+              "blocks": [
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "Exploración visual: análisis de referencias de mundos virtuales, cultura de internet y estética pixel art.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Diseño de interfaces: desarrollo de las diferentes pantallas y funcionalidades en Figma.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Visual design: creación y adaptación de recursos gráficos utilizando Illustrator.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Implementation: integración de algunas interfaces directamente en Unity.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Iteration: ajustes y evolución de la experiencia en colaboración con el equipo de producto y desarrollo.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "El resultado fue una experiencia MMORPG accesible desde el navegador, con un ecosistema de funcionalidades orientadas a la socialización y la participación.\n\nEntre sus principales características:\n- Comunicación pública y privada entre jugadores.\n- Personalización de avatares.\n- Exploración de diferentes zonas.\n- Misiones y actividades.\n- Objetivos comunitarios.\n- Economía virtual vinculada a un sistema de moneda propio.\nLa experiencia buscaba que cada jugador pudiera desarrollar su identidad dentro del mundo y encontrar distintas maneras de participar en la comunidad.",
+              "blocks": [
+                {
+                  "type": "fullWidth",
+                  "image": "images/projects/kekspace/8.png",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/9.png",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "Kekspace evolucionó hasta convertirse en una Alpha funcional, permitiendo que los usuarios comenzaran a experimentar el mundo virtual y sus funcionalidades.\n\nEntre los principales resultados:\n- Desarrollo e implementación de interfaces para el producto.\n- Lanzamiento de una Alpha funcional.\n- Interacción de usuarios reales dentro del mundo.\n- Presentación del proyecto a la comunidad.\n- Creación de un espacio común para reunir a los fans de Pepe.\n- Nuevas oportunidades de interacción entre miembros de la comunidad.\nEl proyecto permitió explorar cómo un MMORPG podía funcionar también como un espacio de encuentro para una comunidad digital preexistente.",
+              "blocks": [
+                {
+                  "type": "metrics",
+                  "items": [
+                    {
+                      "value": "2.000",
+                      "label": "Usuarios simultáneos (peak concurrent users)",
+                      "description": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Traducir una cultura digital en una experiencia interactiva.\n\nKekspace fue una oportunidad para trabajar con una comunidad que ya tenía una identidad, un lenguaje y códigos culturales propios.\n\nUno de los principales desafíos fue trasladar esos elementos a una interfaz y convertirlos en una experiencia digital coherente.\n\nEl proyecto me permitió explorar cómo el diseño visual puede funcionar como puente entre una comunidad y un producto interactivo, y cómo las interfaces pueden contribuir a construir identidad y pertenencia dentro de un mundo virtual.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/kekspace/10.webp",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            }
+          ],
+          "backgroundColor": "#049050"
+        },
+        "image": "images/projects/kekspace/10.webp"
+      },
+      {
+        "id": "huona",
+        "title": "Huo'o na Cuentos",
+        "kind": "ED TECH - MOBILE",
+        "year": "2021",
+        "tag": "",
+        "desc": "Una app educativa para niños que quieren aprender qom.",
+        "visual": "#e8eee8",
+        "ink": "#173d31",
+        "mark": "✳",
+        "image": "images/projects/Huonacuentos/2.PNG",
+        "imageAlt": "",
+        "detail": "",
+        "role": "Product Design",
+        "status": "",
+        "publicationStatus": "published",
+        "caseStudy": {
+          "role": "Product Design",
+          "year": "2021",
+          "status": "",
+          "duration": "",
+          "team": "Proyecto académico con investigadores del CONICET",
+          "platform": "MOBILE",
+          "disciplines": "",
+          "heroImage": "images/projects/Huonacuentos/1.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Aprender a leer y escribir a través de cuentos y videojuegos, en español y qom.\n\nHuo'ona Cuentos es un proyecto educativo desarrollado en colaboración con investigadores del CONICET, que propone una nueva forma de abordar la alfabetización infantil a través de experiencias lúdicas y narrativas.\n\nEl proyecto busca acercar a niños de 6 a 8 años al aprendizaje de la lectura y la escritura en español y qom, combinando cuentos interactivos y mecánicas de videojuego.\n\nLa propuesta integra investigación lingüística, educación y diseño de experiencias digitales para transformar contenidos académicos en actividades accesibles, atractivas y significativas para los chicos.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Huonacuentos/1b.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "¿Cómo transformar conocimiento académico en experiencias de juego?\n\nEl principal desafío era convertir grandes cantidades de información lingüística y educativa en experiencias de gameplay que fueran divertidas y fáciles de comprender para los chicos.\n\nLas investigadoras contaban con contenido especializado sobre alfabetización, vocabulario, gramática y estructuras de ambas lenguas. Sin embargo, trasladar ese conocimiento directamente a una pantalla no garantizaba una experiencia atractiva.\n\nEl desafío de diseño consistía en encontrar el equilibrio entre tres dimensiones:\n- Educación: respetar los objetivos pedagógicos y la precisión de los contenidos lingüísticos.\n- Entretenimiento: transformar el aprendizaje en actividades lúdicas que mantuvieran el interés de los chicos.\n- Escalabilidad: diseñar un sistema reutilizable que permitiera incorporar nuevos cuentos, palabras y actividades sin tener que desarrollar cada experiencia desde cero.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Huonacuentos/4.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "El proyecto se desarrolló junto a investigadoras del CONICET, quienes aportaban el conocimiento especializado necesario para construir una experiencia de alfabetización bilingüe.\n\nLa investigación incluía:\n- Contenido lingüístico en español y qom.\n- Estudios sobre procesos de alfabetización infantil.\n- Vocabulario, gramática y estructuras de ambas lenguas.\n- Relatos y elementos de la cultura qom.\n- Testeos con niños en las provincias de Chaco y Corrientes.\nEl equipo de investigación también realizaba instancias de validación en territorio, trabajando con niños de la audiencia objetivo.\n\nComo referencias para la experiencia se consideraron juegos educativos tradicionales y literatura infantil.\n\nEsta colaboración interdisciplinaria permitió que las decisiones de diseño estuvieran fundamentadas tanto en los objetivos educativos como en las necesidades de los usuarios.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución fue construir una experiencia educativa basada en cuentos interactivos, utilizando la narrativa como hilo conductor del aprendizaje.\n\nEn lugar de presentar ejercicios aislados, los contenidos se integraban dentro de historias que invitaban a los chicos a participar y avanzar a través de distintas actividades.\n\nLa experiencia contemplaba dos idiomas, español y qom, permitiendo trabajar con ambos de manera independiente o combinada.\n\nDesde UX/UI, el trabajo se centró en:\n- Diseñar los flujos de navegación de la experiencia.\n- Crear interfaces para cuentos y actividades.\n- Diseñar las interacciones de los minijuegos.\n- Desarrollar elementos visuales que acompañaran el contenido educativo.\n- Construir una experiencia coherente para usuarios infantiles.\nLa dirección visual incorporó elementos de la cultura qom, buscando que la identidad cultural formara parte de la experiencia y no fuera simplemente un recurso decorativo.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Huonacuentos/3.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "El desarrollo requirió un trabajo constante de intercambio entre las investigadoras y el equipo de diseño.\n\nCada propuesta debía responder a un objetivo de aprendizaje concreto, pero también funcionar como una experiencia de juego.\n\nUno de los principales criterios de diseño fue la escalabilidad: construir una estructura que permitiera ampliar el contenido educativo sin tener que reinventar la experiencia en cada nueva actividad.",
+              "blocks": [
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "Research & content analysis: comprensión de los contenidos lingüísticos y objetivos pedagógicos definidos por las investigadoras.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Gameplay exploration: exploración de posibles mecánicas para transformar los contenidos en actividades interactivas.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "UX/UI design: diseño de los flujos, interfaces e interacciones de los cuentos y minijuegos.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Visual development: creación de recursos gráficos y elementos visuales inspirados en la cultura qom.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Reusable templates: desarrollo de plantillas de actividades que permitieran reutilizar las mecánicas con distintos contenidos educativos.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "6. Validation & iteration: intercambio continuo con las investigadoras y validación de la experiencia mediante testeos con niños.",
+                      "text": "",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "Una experiencia narrativa donde aprender es parte de la aventura.\n\nEl resultado fue un videojuego educativo que integra cuentos interactivos y actividades de alfabetización bilingüe.\n\nLa narrativa funciona como hilo conductor de toda la experiencia, mientras que las actividades permiten que los chicos interactúen con los contenidos de una manera lúdica.\n\nLa experiencia combina:\n- Cuentos interactivos.\n- Actividades de lectura y escritura.\n- Contenidos en español y qom.\n- Mecánicas de juego orientadas al aprendizaje.\n- Elementos visuales inspirados en la cultura qom.\nEl sistema de actividades reutilizables permite mantener una estructura consistente y facilita la incorporación de nuevos contenidos.",
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/Huonacuentos/12.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/Huonacuentos/14.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/Huonacuentos/13.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/Huonacuentos/11.PNG",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "Huo'ona Cuentos logró materializar una propuesta interdisciplinaria en un producto digital que combina alfabetización, cultura y entretenimiento.\n\nEntre los principales resultados:\n- Desarrollo y publicación del producto.\n- Integración de contenidos educativos en español y qom.\n- Diseño de una experiencia basada en cuentos interactivos.\n- Validación con niños de 6 a 8 años.\n- Colaboración entre diseño e investigación académica.\n- Desarrollo de una estructura de actividades reutilizables.\nEl proyecto permitió explorar cómo los videojuegos pueden funcionar como herramientas para acercar contenidos lingüísticos y culturales a las infancias.",
+              "blocks": [
+                {
+                  "type": "video",
+                  "url": "https://www.youtube.com/watch?v=-Asfz-znt6E",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Diseñar para aprender sin dejar de jugar.\n\nHuo'ona Cuentos fue una oportunidad para explorar cómo el diseño de experiencias puede conectar disciplinas que habitualmente trabajan desde perspectivas diferentes: investigación lingüística, educación y desarrollo de videojuegos.\n\nUno de los aprendizajes más importantes fue entender que transformar contenido educativo en gameplay requiere mucho más que presentar información de una manera visualmente atractiva. Implica comprender qué se quiere enseñar, identificar cómo puede convertirse en una interacción y encontrar una mecánica que permita aprender mientras se juega.\n\nTambién fue una experiencia valiosa para trabajar con contenidos culturales y lingüísticos específicos, entendiendo la importancia de diseñar productos que representen y respeten los contextos de sus usuarios.",
+              "blocks": [
+                {
+                  "type": "fullWidth",
+                  "image": "images/projects/Huonacuentos/20.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            }
+          ],
+          "backgroundColor": "#e59a38"
+        }
+      },
+      {
+        "id": "poneprimera",
+        "title": "Poné Primera",
+        "kind": "",
+        "year": "2021",
+        "tag": "",
+        "desc": "Videojuego sobre Conciencia Vial para adolescentes que quieren empezar a manejar.",
+        "visual": "#e8eee8",
+        "ink": "#173d31",
+        "mark": "✳",
+        "image": "images/projects/shell/2.PNG",
+        "imageAlt": "",
+        "detail": "",
+        "role": "UX Designer",
+        "status": "",
+        "publicationStatus": "published",
+        "caseStudy": {
+          "role": "UX Designer",
+          "year": "2021",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "MOBILE",
+          "disciplines": "",
+          "heroImage": "images/projects/shell/Captura.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Poné Primera es un videojuego educativo desarrollado para Shell, orientado a promover la conciencia vial entre adolescentes de 13 a 17 años.\n\nEl proyecto propone abordar conceptos de seguridad vial mediante escenarios interactivos que presentan situaciones cotidianas relacionadas con la conducción y el comportamiento responsable en el tránsito.\n\nA través de actividades y desafíos, los jugadores pueden poner a prueba sus conocimientos, identificar elementos de seguridad y aprender buenas prácticas de conducción.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/shell/3.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "**¿Cómo transformar contenidos educativos en experiencias atractivas para adolescentes?**\n\nEl proyecto buscaba complementar programas de capacitación en seguridad vial mediante un formato más interactivo y cercano a las nuevas generaciones.\n\nEl principal desafío consistía en traducir información y recomendaciones sobre seguridad vial en actividades que permitieran a los adolescentes aprender participando.\n\nEn lugar de presentar contenidos únicamente de manera informativa, la propuesta debía convertirlos en situaciones concretas donde los jugadores pudieran identificar elementos, reconocer comportamientos adecuados y comprender conceptos relacionados con la conducción segura.",
+              "blocks": []
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "Los contenidos educativos fueron definidos en colaboración con Shell y especialistas en seguridad vial.\n\nLa investigación se centró en comprender los conceptos y conocimientos que debían transmitirse, para luego encontrar formas de incorporarlos a la experiencia interactiva.\n\nEntre los contenidos abordados se encontraban:\n- Preparación del vehículo antes de iniciar un viaje.\n- Identificación de elementos de seguridad.\n- Reconocimiento de buenas prácticas de conducción.\n- Comportamientos responsables en diferentes situaciones de tránsito.\nComo referencia para la experiencia se exploraron los juegos de preguntas y respuestas, buscando un formato que permitiera presentar información de manera sencilla y participativa.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución consistió en organizar el contenido educativo en una serie de escenarios independientes, cada uno centrado en una situación específica de seguridad vial.\n\nCada escenario presentaba una consigna y proponía al jugador identificar las acciones o elementos correctos.\n\nPor ejemplo, en una actividad el jugador debía preparar un vehículo antes de salir a la ruta, identificando elementos como el combustible, los espejos, el cinturón de seguridad y el kit de primeros auxilios.\n\nLa experiencia incorporaba feedback visual y explicaciones para ayudar a comprender las respuestas correctas e incorrectas.\n\nEste enfoque permitía transformar recomendaciones teóricas en pequeñas experiencias de aprendizaje.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "El proceso comenzó con un brief general y la participación en la definición de la experiencia.\n\nA partir de los contenidos y objetivos educativos, el trabajo se organizó en diferentes etapas:",
+              "blocks": [
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "Content Analysis",
+                      "text": "Comprensión de los contenidos de seguridad vial y los objetivos de aprendizaje.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Gameplay Definition",
+                      "text": "Participación en la definición de cómo presentar los contenidos mediante actividades interactivas.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "UX Design",
+                      "text": "Desarrollo de la arquitectura de información y los wireframes.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Scenario Design",
+                      "text": "Definición de las situaciones y actividades que conformarían cada escenario.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Visual Development",
+                      "text": "Preparación de los recursos gráficos e ilustraciones en Adobe Illustrator.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "Implementation Handoff",
+                      "text": "preparación de los diseños y assets para su implementación en Unity.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "El resultado fue un videojuego mobile compuesto por entre 6 y 10 escenarios independientes, que permitían abordar diferentes situaciones relacionadas con la seguridad vial.\n\nLas actividades utilizaban consignas directas y opciones de respuesta para involucrar al jugador en la resolución de cada desafío.\n\nLa dirección visual apostó por ilustraciones coloridas, personajes y vehículos estilizados, con una interfaz de alto contraste y botones de gran tamaño para facilitar la interacción.\n\nEl feedback visual permitía identificar las respuestas correctas y comprender los errores mediante explicaciones.\n\nLa combinación de escenarios, ilustraciones e interacciones buscaba hacer que los contenidos educativos fueran más accesibles y fáciles de incorporar.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/shell/4.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "Poné Primera llegó a implementarse dentro de un programa educativo de seguridad vial.\n\nEntre los principales resultados:\n- Desarrollo de una experiencia educativa mobile.\n- Diseño de entre 6 y 10 escenarios interactivos.\n- Traducción de contenidos especializados en actividades de juego.\n- Implementación dentro de un programa educativo.\n- Realización de pruebas piloto con adolescentes.\nEl proyecto permitió explorar el potencial de los videojuegos como complemento de iniciativas de educación y concientización vial.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "**Poné Primera fue una oportunidad para trabajar en la intersección entre diseño de experiencias y educación.**\n\nUno de los principales aprendizajes fue entender cómo transformar información especializada en interacciones simples, sin perder de vista el objetivo educativo.\n\nEl proyecto también permitió explorar cómo el diseño de escenarios y actividades puede ayudar a que los usuarios se involucren activamente con contenidos que, presentados de manera tradicional, podrían resultar menos atractivos.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#fcce07"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kids",
+    "name": "LIBROS",
+    "subtitle": "",
+    "desc": "",
+    "color": "#83e7bb",
+    "ink": "#173d31",
+    "image": "images/libros_closed.png",
+    "openImage": "images/libros_open.png",
+    "symbol": "☻",
+    "cards": [
+      {
+        "id": "croqui",
+        "title": "Croqui El Inventor",
+        "kind": "",
+        "year": "2025-2026",
+        "tag": "ILLUSTRATION - WRITING",
+        "desc": "Un cocodrilo intrépido en su salud bucal",
+        "visual": "radial-gradient(circle at 50% 50%,#ffe1a6 0 17%,#f4a18a 18% 45%,#b5a2db 46%)",
+        "ink": "#5b354a",
+        "mark": "T",
+        "detail": "TuyTuy explora cómo una experiencia lúdica puede acompañar hábitos y bienestar en preadolescentes, con una propuesta supervisada y pensada junto a adultos referentes.",
+        "role": "",
+        "status": "",
+        "caseStudy": {
+          "role": "",
+          "year": "2025-2026",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "",
+          "disciplines": "",
+          "heroImage": "images/projects/Croqui/Captura.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Croqui es un libro infantil ilustrado para niños de 0 a 3 años. A través de una historia divertida y completamente rimada, presenta una situación cotidiana: la higiene bucal.\n\nEl proyecto nació de una pregunta espontánea: ¿cómo se lavaría los dientes un cocodrilo? A partir de esa idea, desarrollé una historia protagonizada por Croqui, un personaje curioso que inventa su propio cepillo y pasta dental para poder lavarse los dientes.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Croqui/22.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "Croqui fue mi primer proyecto de creación de un libro infantil. El desafío consistió en transformar una idea sencilla y espontánea en una historia completa, con identidad propia y un lenguaje adecuado para los más pequeños.\n\nQuería experimentar con la escritura de un cuento íntegramente rimado, encontrar un ritmo que funcionara al leerlo en voz alta y acompañar la narración con ilustraciones que le dieran vida al personaje.",
+              "blocks": []
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "La idea surgió a partir de una experiencia cotidiana con mi hija, que estaba empezando a comer y a incorporar el hábito de cepillarse los dientes.\n\nEn ese contexto apareció la pregunta que dio origen al proyecto: ¿cómo haría un cocodrilo para lavarse los dientes?\n\nComo referencia, tomé libros infantiles dirigidos a bebés, especialmente aquellos que utilizan textos breves y repetitivos.\n\nTambién tuve presente la experiencia de lectura compartida entre adultos y niños pequeños. Busqué que el texto tuviera musicalidad y resultara entretenido al leerlo en voz alta, mientras acompañaba una rutina cotidiana.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Croqui/3.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución fue construir una historia humorística alrededor de un problema muy particular: Croqui necesita lavarse los dientes, pero para hacerlo debe encontrar una solución a su manera.\n\nAsí aparece la invención de un cepillo y una pasta dental, elementos que permiten resolver el conflicto de la historia.\n\nEl principal recurso narrativo son las rimas y los juegos de palabras. A través de ellos, la higiene bucal se incorpora de manera divertida, sin convertir el cuento en una explicación didáctica.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Croqui/4.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "El proceso fue completamente individual y abarcó tanto la escritura como la ilustración.\n\nPrimero desarrollé una versión inicial de la historia. Después trabajé sobre el texto, revisando y corrigiendo los versos hasta encontrar las rimas y el ritmo que buscaba.\n\nUna vez terminada la narración, dividí la historia en páginas y comencé a desarrollar las ilustraciones para acompañar cada fragmento.\n\nRealicé las ilustraciones vectoriales en Adobe Illustrator, utilizando formas simples y colores planos para construir un universo visual accesible y atractivo para los lectores más pequeños.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Croqui/5.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "El resultado es un libro ilustrado de formato cuadrado, con una extensión de entre 20 y 30 páginas.\n\nLa propuesta visual utiliza ilustraciones vectoriales, formas simples y colores planos. Cada página combina texto e imagen, integrando la narración con las escenas ilustradas.\n\nLa composición busca acompañar el ritmo del cuento y hacer que las ilustraciones formen parte de la experiencia de lectura, en lugar de funcionar únicamente como decoración.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Croqui/6.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "Croqui llegó a convertirse en un libro físico y actualmente cuenta con una segunda versión impresa.\n\nLa historia también fue compartida con mi hija y recibió comentarios positivos de familiares y amigos.\n\nMás allá del resultado material, el proyecto me permitió concretar mi primer libro infantil y recorrer de manera integral el proceso de creación y producción.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Croqui fue una oportunidad para experimentar con un formato nuevo y descubrir todo lo que implica transformar una idea en un libro.\n\nEl principal aprendizaje fue llevar adelante el proceso completo de creación: desarrollar una historia, trabajar su escritura, construir un lenguaje visual y convertir todo ese trabajo en una pieza impresa.\n\nTambién fue una experiencia que me permitió explorar la relación entre narrativa e ilustración y abrir la puerta a futuros proyectos editoriales.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Croqui/7.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            }
+          ],
+          "backgroundColor": "#75c6cc"
+        },
+        "image": "images/projects/Croqui/Captura.PNG",
+        "publicationStatus": "published"
+      },
+      {
+        "id": "reino",
+        "title": "La Fiesta de la Naranja",
+        "kind": "DIGITAL ENTERTAINMENT",
+        "year": "2023",
+        "tag": "KIDS CONTENT",
+        "desc": "Experiencias digitales dentro de un universo infantil reconocido.",
+        "visual": "linear-gradient(135deg,#a7d9ff,#b6e8a5 50%,#ffe08b)",
+        "ink": "#27614d",
+        "mark": "RI",
+        "detail": "Trabajo en productos digitales y experiencias interactivas vinculadas al entretenimiento infantil.",
+        "role": "Multimedia design · Interactive experiences",
+        "status": "Professional experience",
+        "caseStudy": {
+          "role": "Multimedia design · Interactive experiences",
+          "year": "2023",
+          "status": "Professional experience",
+          "duration": "[Completar duración]",
+          "team": "[Completar equipo]",
+          "platform": "[Completar plataforma]",
+          "disciplines": "Multimedia design · Interactive experiences",
+          "heroImage": "",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Trabajo en productos digitales y experiencias interactivas vinculadas al entretenimiento infantil.",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Mi responsabilidad",
+                  "text": "Multimedia design · Interactive experiences"
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "[Completar problema, audiencia, importancia y restricciones del proyecto.]",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Personas involucradas",
+                  "text": "[Completar con información validada.]"
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "[Completar métodos, participantes y hallazgos de investigación reales.]",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "quote": "[Agregar cita real o eliminar este bloque.]",
+                  "author": "[Completar fuente]"
+                },
+                {
+                  "type": "gallery",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "[Completar concepto de solución y cómo responde al desafío.]",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Decisiones de diseño",
+                  "text": "[Completar funcionalidades y justificación.]"
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "[Completar el proceso y las iteraciones documentadas.]",
+              "blocks": [
+                {
+                  "type": "process",
+                  "steps": []
+                },
+                {
+                  "type": "gallery",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "[Completar descripción de entregables y experiencia final.]",
+              "blocks": [
+                {
+                  "type": "fullWidth",
+                  "image": "",
+                  "alt": "",
+                  "caption": "[Agregar capturas finales]"
+                },
+                {
+                  "type": "compare",
+                  "items": []
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "[Completar resultados reales. No hay métricas documentadas todavía.]",
+              "blocks": [
+                {
+                  "type": "metrics",
+                  "items": []
+                },
+                {
+                  "type": "text",
+                  "title": "Aprendizajes",
+                  "text": "[Completar aprendizajes reales.]"
+                }
+              ]
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "[Completar reflexión y próximos pasos.]",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#fb9d6a"
+        },
+        "publicationStatus": "draft"
+      }
+    ]
+  },
+  {
+    "id": "digital",
+    "name": "APPS",
+    "subtitle": "",
+    "desc": "",
+    "color": "#9c9bff",
+    "ink": "#17162a",
+    "image": "images/apps_closed.png",
+    "openImage": "images/apps_open.png",
+    "symbol": "⌘",
+    "cards": [
+      {
+        "id": "fcf",
+        "title": "Fan Controlled Football",
+        "kind": "UX / UI",
+        "year": "2023",
+        "tag": "DIGITAL PRODUCT",
+        "desc": "Una experiencia mobile que combina gaming, comunidad y deporte en vivo.",
+        "visual": "linear-gradient(145deg,#a8a9f5,#d4d5ff 55%,#f1c5ff)",
+        "ink": "#3b3978",
+        "mark": "UI",
+        "detail": "Proyectos de diseño de producto digital, desde la comprensión del problema y los flujos hasta la definición de interfaces y prototipos.",
+        "role": "UX research · Interaction design · UI",
+        "status": "",
+        "caseStudy": {
+          "role": "UX research · Interaction design · UI",
+          "year": "2023",
+          "status": "",
+          "duration": "",
+          "team": "[Completar equipo]",
+          "platform": "MOBILE",
+          "disciplines": "UX research · Interaction design · UI",
+          "heroImage": "images/projects/Fancontrolle/1.jpg",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Fan Controlled Football (FCF) es una liga de fútbol americano en la que los fans tienen un rol activo en la experiencia deportiva.\n\nComo parte de este ecosistema, trabajé en el diseño UX/UI de una aplicación mobile que buscaba ampliar la participación de los usuarios a través de distintas experiencias de gamificación y funcionalidades sociales.\n\nLa aplicación reunía minijuegos, un sistema de puntos y recompensas, avatares personalizables, un store y salas de chat vinculadas a equipos y partidos.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Fancontrolle/2.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "El principal desafío era generar nuevas oportunidades de participación para los fans, extendiendo la experiencia deportiva más allá de la transmisión de los partidos.\n\nLa propuesta debía reunir distintas dinámicas de entretenimiento y socialización en una misma aplicación, manteniendo una experiencia coherente y alineada con la identidad de FCF.\n\nEsto implicaba diseñar funcionalidades diferentes —minijuegos, personalización, recompensas y chat— que pudieran convivir dentro de un mismo producto.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Fancontrolle/3.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "El trabajo partió de un producto existente, junto con un brief de requerimientos y wireframes proporcionados por el cliente.\n\nNo se realizó una investigación formal independiente. El proceso de diseño se apoyó en la comprensión del producto, sus funcionalidades existentes y las necesidades planteadas para su evolución.\n\nA partir de ese contexto, se identificaron distintos componentes de la experiencia:\n\n- Entretenimiento: minijuegos de habilidad, reflejos y trivia sobre fútbol americano.\n- Progresión y recompensas: puntos obtenidos mediante el juego y la participación durante las transmisiones.\n- Identidad digital: avatares personalizables con prendas y accesorios.\n- Comunidad: salas de chat asociadas a equipos y partidos.\nLa experiencia también contemplaba la competencia entre usuarios mediante rankings y dentro de los propios minijuegos.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución consistió en reunir las distintas funcionalidades en una aplicación mobile con una navegación inferior que permitía acceder a sus principales secciones.\n\nLa experiencia se organizaba alrededor de cuatro grandes componentes:",
+              "blocks": [
+                {
+                  "type": "text",
+                  "title": "Minijuegos",
+                  "text": "Una colección de juegos de habilidad, reflejos y trivia que ofrecían distintas formas de entretenimiento y participación."
+                },
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/Fancontrolle/4.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/Fancontrolle/5.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/Fancontrolle/6.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "title": "Sistema de puntos y recompensas",
+                  "text": "Los usuarios obtenían puntos al jugar y participar durante las transmisiones. Estos puntos podían utilizarse para comprar objetos en el store y desbloquear elementos de personalización, además de alimentar los rankings."
+                },
+                {
+                  "type": "text",
+                  "title": "Avatares, Store y Chat Room",
+                  "text": "Cada usuario contaba con un avatar personalizable mediante prendas y accesorios. El store permitía ampliar sus opciones de apariencia y construir una identidad propia dentro de la plataforma. También se contaba con salas de conversación vinculadas a equipos y partidos que permitían a los fans interactuar mientras seguían las transmisiones desde otro dispositivo."
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/Fancontrolle/7.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "Mi participación abarcó el diseño UX/UI de todas las funcionalidades mencionadas.\n\nEl proceso comenzó con el análisis del brief y los wireframes proporcionados por el cliente. A partir de esos materiales, trabajé en los flujos y la estructura de las experiencias, desarrollando wireframes antes de avanzar hacia las interfaces visuales.\n\nEl diseño se realizó utilizando un sistema de diseño existente, lo que permitió mantener consistencia entre las distintas secciones de la aplicación.\n\nTrabajé con Figma e Illustrator y colaboré con un equipo multidisciplinario integrado por desarrolladores, Product Managers y otros diseñadores.",
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/Fancontrolle/8.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/Fancontrolle/9.PNG",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "El resultado fue una aplicación mobile con una identidad visual deportiva, alineada con la marca FCF.\n\nLas distintas funcionalidades compartían un mismo lenguaje visual, permitiendo que los minijuegos, el store, los avatares y las salas de chat se percibieran como partes de una experiencia unificada.\n\nLa navegación inferior organizaba el acceso a las secciones principales, mientras que el sistema de personalización y recompensas aportaba continuidad entre las distintas actividades.\n\nLa aplicación funcionaba como complemento de las transmisiones: los usuarios podían seguir los partidos en un dispositivo e interactuar con la experiencia de FCF desde otro.",
+              "blocks": []
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "El diseño llegó a implementarse en un producto publicado y utilizado por fans durante las temporadas de Fan Controlled Football.\n\nEl proyecto permitió llevar a una aplicación real una experiencia que combinaba entretenimiento, personalización, competencia y comunidad.\n\nAunque no cuento con métricas de descargas, participación o actividad de usuarios, la implementación del producto representa un resultado concreto del trabajo realizado.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "FCF fue una oportunidad para trabajar sobre un producto existente y participar en su evolución, incorporando nuevas funcionalidades y experiencias.\n\nEl principal aprendizaje fue diseñar dentro de un ecosistema digital con múltiples componentes conectados, manteniendo una experiencia consistente sin perder de vista las particularidades de cada funcionalidad.\n\nTambién fue una experiencia valiosa de colaboración multidisciplinaria, trabajando junto a perfiles de producto y desarrollo para llevar las propuestas de diseño a un producto publicado.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/Fancontrolle/13.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            }
+          ],
+          "backgroundColor": "#000018"
+        },
+        "image": "images/projects/Fancontrolle/13.PNG"
+      },
+      {
+        "id": "web",
+        "title": "Dermic VR",
+        "kind": "INTERACTIVE DESIGN",
+        "year": "2021",
+        "tag": "",
+        "desc": "Una experiencia inmersiva para acompañar a niños y adolescentes durante la vacunación.",
+        "visual": "repeating-radial-gradient(circle at 50% 50%,#d9d4ff 0 14px,#9894e9 15px 30px)",
+        "ink": "#35316d",
+        "mark": "↗",
+        "detail": "Diseño y desarrollo de experiencias web con foco en interacción, narrativa y personalidad visual.",
+        "role": "Visual design · UI ",
+        "status": "",
+        "caseStudy": {
+          "role": "Visual design · UI ",
+          "year": "2021",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "APP",
+          "disciplines": "",
+          "heroImage": "images/projects/dermic/Captura.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Dermic VR es una aplicación de realidad virtual diseñada para ayudar a niños y adolescentes a afrontar el miedo y la ansiedad asociados a las vacunas.\n\nLa propuesta utiliza una experiencia inmersiva para distraer al usuario durante la aplicación, transportándolo a un mundo de fantasía donde puede interactuar con personajes y participar de distintas actividades.\n\nLa experiencia contempla dos modalidades: una más exploratoria para niños y otra con juegos para adolescentes.",
+              "blocks": []
+            },
+            {
+              "id": "challenge",
+              "title": "The Challenge",
+              "intro": "El principal desafío era diseñar una experiencia digital capaz de acompañar a niños y adolescentes durante un procedimiento que puede generar miedo y ansiedad.\n\nLa experiencia debía captar su atención y ofrecer un entorno atractivo en el que pudieran concentrarse mientras el profesional de salud realizaba la vacunación.\n\nDesde el diseño, esto implicaba desarrollar interfaces que funcionaran dentro de un entorno de realidad virtual, sin interrumpir la inmersión ni competir visualmente con el mundo 3D.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/dermic/images.jfif",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & Discovery",
+              "intro": "El proyecto fue impulsado por una empresa de tecnología y desarrollo. Para comenzar el trabajo recibí wireframes que definían la estructura de las interfaces.\n\nComo referencias de diseño utilicé videojuegos y experiencias de realidad virtual, tomando como punto de partida las convenciones de interacción de este tipo de entornos.\n\nLa experiencia estaba dirigida a usuarios de entre 6 y 17 años y contemplaba distintas formas de participación según la edad:\n\n- Para los niños, una experiencia más exploratoria dentro de un mundo fantástico.\n\n- Para los adolescentes, una propuesta que incorporaba juegos y actividades.\n\nEl visor se utilizaba mientras el usuario permanecía sentado y el profesional realizaba la aplicación de la vacuna.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The Solution",
+              "intro": "La solución consistió en una experiencia inmersiva de realidad virtual que permitía trasladar la atención del usuario hacia un entorno fantástico durante la vacunación.\n\nDentro de ese mundo, los usuarios podían interactuar con personajes mediante controles manuales del visor. La experiencia incorporaba música, diálogos y efectos de sonido para construir una ambientación envolvente.\n\nLa propuesta se adaptaba a diferentes edades: los niños podían explorar el entorno e interactuar con sus personajes, mientras que los adolescentes contaban con juegos.\n\nLa duración de la experiencia podía variar según el tiempo requerido para el procedimiento de vacunación.",
+              "blocks": []
+            },
+            {
+              "id": "design-process",
+              "title": "Design Process",
+              "intro": "Mi responsabilidad estuvo enfocada en el diseño de las interfaces que se integraban dentro del entorno virtual.\n\nPartí de wireframes previamente definidos y trabajé sobre su traducción visual, considerando las particularidades de una experiencia inmersiva.\n\nLas interfaces se resolvieron como paneles flotantes dentro del mundo 3D, con una estética minimalista para evitar distracciones y mantener el foco en la experiencia.\n\nRealicé el diseño visual en Adobe Illustrator y trabajé en colaboración con desarrolladores especializados en realidad virtual.\n\nDurante el desarrollo también se realizaron pruebas con niños y adolescentes, aunque no participé directamente en esas instancias.",
+              "blocks": []
+            },
+            {
+              "id": "final-design",
+              "title": "Final Design",
+              "intro": "El resultado fue una experiencia de realidad virtual con interfaces integradas en el entorno 3D.\n\nLos paneles flotantes utilizaban un lenguaje visual minimalista, pensado para acompañar la interacción sin sobrecargar el campo visual del usuario.\n\nLa navegación e interacción se realizaban mediante los controles manuales del visor, permitiendo que los usuarios interactuaran con los elementos de la experiencia sin salir del entorno virtual.\n\nLa propuesta combinaba exploración, personajes, juegos y recursos audiovisuales para ofrecer una distracción durante la vacunación.",
+              "blocks": []
+            },
+            {
+              "id": "results",
+              "title": "Results & Impact",
+              "intro": "Dermic VR llegó a implementarse y publicarse, y fue utilizado en el contexto de clínicas privadas.\n\nAunque no cuento con métricas de uso ni información sobre el impacto concreto en la ansiedad o el miedo de los pacientes, el proyecto permitió llevar una experiencia de realidad virtual a un contexto real de atención sanitaria.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Dermic VR fue una oportunidad para explorar el diseño de interfaces en un medio diferente al de las aplicaciones y plataformas tradicionales.\n\nEl principal aprendizaje fue comprender las particularidades de diseñar para realidad virtual: la ubicación de los elementos dentro del espacio, la interacción mediante controles y la necesidad de mantener una interfaz clara sin interrumpir la inmersión.\n\nTambién fue una experiencia que amplió mi perspectiva sobre cómo el diseño de experiencias digitales puede aplicarse a contextos sensibles y cotidianos, más allá del entretenimiento.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#2d4e80"
+        },
+        "image": "images/projects/dermic/2.PNG"
+      },
+      {
+        "id": "epson",
+        "title": "Epson AI Image Generator",
+        "kind": "",
+        "year": "",
+        "tag": "",
+        "desc": "",
+        "visual": "",
+        "ink": "",
+        "mark": "",
+        "image": "images/projects/epson/3.PNG",
+        "imageAlt": "",
+        "detail": "",
+        "role": "",
+        "status": "",
+        "publicationStatus": "published",
+        "caseStudy": {
+          "role": "",
+          "year": "",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "",
+          "disciplines": "",
+          "heroImage": "images/projects/epson/5.webp",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Como parte de una activación de marca de Epson en el shopping DOT, desarrollamos una experiencia interactiva que permitía a los visitantes crear y personalizar sus propias fotografías utilizando inteligencia artificial.\n\nLa instalación funcionaba como una cámara interactiva: las personas se sacaban una foto, la intervenían con dibujos y stickers, elegían un estilo visual generado mediante IA y finalmente podían imprimir el resultado.",
+              "blocks": []
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "El concepto de la activación fue propuesto por la agencia y aprobado por Epson.\n\nPara explorar la experiencia, tomé como referencia aplicaciones de edición fotográfica, especialmente sus recursos para intervenir imágenes y presentar herramientas creativas de manera accesible.\n\nA partir del objetivo de la activación, se definió un recorrido que permitía a cada visitante experimentar con su propia fotografía y obtener un resultado personalizado.\n\nLa experiencia debía ser fácil de comprender, atractiva visualmente y lo suficientemente ágil para funcionar en un entorno concurrido como un shopping.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución fue una experiencia interactiva organizada en cinco etapas:\n\n- Captura: el visitante se sacaba una fotografía utilizando la cámara del stand.\n\n- Edición: podía dibujar libremente sobre su imagen y agregar stickers.\n\n- Transformación con IA: elegía un estilo visual de una galería de filtros con diferentes propuestas artísticas.\n\n- Previsualización: revisaba el resultado antes de confirmar.\n\n- Impresión: recibía una copia física de su creación.\n\nLa combinación de intervención manual e inteligencia artificial permitía que cada participante tuviera un rol activo en la creación de su imagen, en lugar de limitarse a aplicar un filtro automático.",
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/epson/1.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/epson/2.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/epson/4.PNG",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "Mi trabajo se concentró en las interfaces de edición y aplicación de filtros.\n\nPartiendo de un brief, desarrollé los wireframes desde cero para estructurar las interacciones y definir cómo se presentarían las herramientas creativas al visitante.\n\nLuego trabajé en el diseño visual utilizando Adobe Illustrator, buscando una estética propia, lúdica y creativa, que acompañara el carácter experimental de la activación.\n\nLas pantallas estaban destinadas a una pantalla táctil de gran formato instalada en el stand.\n\nDurante el proceso colaboré con desarrolladores y participé en pruebas de usabilidad antes de la instalación.",
+              "blocks": []
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "El resultado fue una experiencia digital interactiva diseñada para una pantalla táctil de gran formato.\n\nLa interfaz tenía una identidad visual propia, con una estética lúdica y creativa. Los filtros de IA se presentaban mediante miniaturas que permitían anticipar cómo se transformaría la fotografía.\n\nLa experiencia incluía instrucciones paso a paso para acompañar a los visitantes durante el recorrido y una instancia de previsualización antes de confirmar la impresión.\n\nEl diseño buscaba reducir la fricción en cada interacción y mantener un ritmo ágil, especialmente importante en una activación con circulación constante de personas.",
+              "blocks": []
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "La experiencia se implementó y permaneció instalada durante varios meses en el shopping DOT.\n\nLos visitantes podían utilizarla para crear sus propias fotografías intervenidas y llevarse una impresión física como recuerdo de la activación.\n\nLa instalación tuvo una participación importante del público, aunque no cuento con cifras concretas de visitantes ni métricas de uso.\n\nEl proyecto permitió mostrar las posibilidades de impresión de Epson a través de una experiencia interactiva que conectaba creatividad, tecnología y un resultado tangible.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Este proyecto fue una oportunidad para trabajar en el diseño de una experiencia digital pensada para un espacio físico y para usuarios que interactuaban con ella por primera vez.\n\nEl principal aprendizaje fue considerar que una interfaz para una instalación presencial tiene necesidades distintas a las de una aplicación tradicional: debe ser clara, intuitiva y rápida, y acompañar al usuario durante todo el recorrido sin generar demoras innecesarias.\n\nTambién fue interesante trabajar en una experiencia en la que la interacción digital terminaba convirtiéndose en un objeto físico que cada visitante podía llevarse.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#484c6d"
+        }
+      },
+      {
+        "id": "fabulab",
+        "title": "Fabulab",
+        "kind": "",
+        "year": "",
+        "tag": "",
+        "desc": "",
+        "visual": "#e8eee8",
+        "ink": "#173d31",
+        "mark": "✳",
+        "image": "images/projects/fabulab/3.jfif",
+        "imageAlt": "",
+        "detail": "",
+        "role": "",
+        "status": "",
+        "publicationStatus": "published",
+        "caseStudy": {
+          "role": "",
+          "year": "",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "",
+          "disciplines": "Product Advisory · QA Testing · UX Contribution",
+          "heroImage": "images/projects/fabulab/1.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Fabulab es un prototipo de plataforma creativa para chicos de entre 8 y 12 años, que les permite inventar personajes y objetos, construir historias y crear experiencias interactivas.\n\nLa propuesta combina herramientas de creación con elementos propios de un videojuego y una dimensión social: los usuarios pueden compartir sus producciones, explorar las de otros chicos y colaborar en proyectos.\n\nEl producto está disponible para WebGL y dispositivos móviles.\n\nMi participación consiste en evaluar la experiencia desde la perspectiva del usuario, detectar problemas de funcionamiento y usabilidad, y aportar recomendaciones para mejorar el producto.",
+              "blocks": []
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "El principal desafío de Fabulab es ofrecer una experiencia de creación suficientemente amplia y flexible para estimular la creatividad de los chicos, sin que las herramientas se conviertan en una barrera para utilizarlas.\n\nEl producto reúne distintas posibilidades: crear personajes y objetos, editar escenas, incorporar diálogos, animar elementos y construir historias o pequeños videojuegos.\n\nEsa variedad implica un desafío de UX: lograr que usuarios de entre 8 y 12 años puedan comprender las funcionalidades y aprender a utilizarlas sin encontrarse con flujos demasiado complejos.\n\nMi participación se enfoca en identificar esos puntos de fricción y proponer mejoras desde una mirada de producto y experiencia de usuario.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/fabulab/2.jfif",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "Mi evaluación no se basa en un proceso formal de investigación con usuarios. Pruebo el prototipo desde mi propia perspectiva como usuaria y utilizo mi experiencia en diseño de productos digitales para analizar los flujos y las funcionalidades.\n\nDurante las pruebas presto especial atención a:\n\n- La comprensión de las herramientas de creación.\n\n- La facilidad para editar personajes y escenas.\n\n- La claridad de los recorridos.\n\n- La complejidad de los flujos y la curva de aprendizaje.\n\nUno de los principales problemas que identifico es que algunas funcionalidades pueden resultar difíciles de comprender para los chicos y que ciertos recorridos requieren demasiados pasos o decisiones.\n\nEstas observaciones se convierten en propuestas concretas de mejora para el equipo.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "Mi aporte está orientado a mejorar la experiencia de uso del prototipo sin perder de vista su objetivo creativo.\n\nDesde mi rol de asesora, QA Tester y colaboradora en UX, trabajo sobre tres ejes:\n\n- Usabilidad: identifico funcionalidades que pueden resultar difíciles de entender.\n\n- Experiencia de creación: evalúo las herramientas para crear y editar personajes y escenas.\n\n- Calidad del producto: pruebo el funcionamiento de las distintas versiones y detecto comportamientos inesperados.\n\nEn lugar de limitarme a señalar problemas, propongo posibles soluciones y mejoras de UX, que converso directamente con el equipo de desarrollo.",
+              "blocks": []
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "Mi proceso de trabajo combina exploración, pruebas y comunicación directa con los desarrolladores.",
+              "blocks": [
+                {
+                  "type": "process",
+                  "steps": [
+                    {
+                      "title": "1. Exploración del prototipo",
+                      "text": "Pruebo las versiones WebGL y mobile para familiarizarme con las funcionalidades y los distintos recorridos de la experiencia.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "2. Evaluación de funcionalidades",
+                      "text": "Me concentro principalmente en las herramientas de creación y edición de escenas, analizando cómo se utilizan y qué tan comprensibles resultan.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "3. QA testing",
+                      "text": "Realizo pruebas funcionales para detectar errores, comportamientos inesperados y posibles problemas de navegación o uso.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "4. Identificación de fricciones",
+                      "text": "A partir de las pruebas, identifico funcionalidades que pueden generar confusión y flujos que resultan demasiado complejos para el público objetivo.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "title": "5. Propuestas y comunicación",
+                      "text": "Comparto recomendaciones de UX y sugerencias de mejora directamente con los desarrolladores, aportando una perspectiva centrada en el usuario.",
+                      "image": "",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "Fabulab propone una interfaz colorida y lúdica, pensada para acompañar una experiencia de creación dirigida a chicos.\n\nLa plataforma cuenta con herramientas organizadas en menús y paneles, desde donde los usuarios pueden acceder a distintas opciones para construir sus propias producciones.\n\nLa experiencia se adapta a dos entornos: WebGL y dispositivos móviles.\n\nMi participación no se enfoca en definir la dirección visual ni diseñar la interfaz completa, sino en evaluar cómo funcionan las herramientas y cómo puede mejorarse su comprensión y utilización.",
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/fabulab/4.jfif",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fabulab/5.jfif",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fabulab/6.jfif",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/fabulab/7.jfif",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "Mi participación contribuye a identificar problemas de usabilidad y funcionamiento durante la etapa de prototipo.\n\nAlgunas de las recomendaciones que realizo se incorporan al producto, aunque no cuento con métricas ni información suficiente para cuantificar su impacto.\n\nTambién participo en pruebas de la experiencia desde una perspectiva de QA y UX, aportando una mirada externa al equipo de desarrollo.\n\nEl principal valor de mi intervención es ayudar a detectar posibles obstáculos en la interacción antes de avanzar con el desarrollo del producto.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Fabulab es una experiencia valiosa porque me permite participar en un proyecto desde un rol que va más allá del diseño de interfaces.\n\nTrabajar como asesora y QA Tester me ayuda a desarrollar una mirada más crítica sobre los productos digitales: no solo evalúo si una funcionalidad funciona, sino que también me pregunto si se entiende, si resulta intuitiva y si responde a las necesidades de quienes la van a utilizar.\n\nTambién refuerza mi interés por el diseño de experiencias interactivas para chicos, especialmente aquellas que combinan creatividad, juego y tecnología.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#cddee8"
+        }
+      },
+      {
+        "id": "vocaciones",
+        "title": "Vocaciones",
+        "kind": "",
+        "year": "",
+        "tag": "",
+        "desc": "",
+        "visual": "#e8eee8",
+        "ink": "#173d31",
+        "mark": "✳",
+        "image": "",
+        "imageAlt": "",
+        "detail": "",
+        "role": "",
+        "status": "",
+        "publicationStatus": "published",
+        "caseStudy": {
+          "role": "",
+          "year": "",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "",
+          "disciplines": "UX/UI Design · Multimedia Design · Augmented Reality",
+          "heroImage": "images/projects/vocaciones/1.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Vocaciones es una experiencia interactiva de realidad aumentada desarrollada para Tecnópolis en 2021. Está dirigida a adolescentes de entre 15 y 18 años y propone acercarlos a distintas profesiones a través del juego y la exploración.\n\nLa experiencia funciona mediante tablets disponibles en el espacio. Los visitantes escanean códigos QR asociados a diferentes vocaciones y acceden a actividades lúdicas que les permiten experimentar algunas de las tareas relacionadas con cada profesión.\n\nEntre las vocaciones representadas se encuentran el diseño de videojuegos, el diseño de indumentaria, la música y los deportes.",
+              "blocks": []
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "El proyecto parte de un brief que define las vocaciones y las actividades que representan cada una.\n\nA partir de ese material, el trabajo de diseño consiste en traducir las propuestas en dinámicas interactivas y recorridos de usuario que permitan experimentar cada profesión de manera lúdica.\n\nAlgunos ejemplos de las actividades son:\n\n- Música: una experiencia en la que el adolescente juega a ser DJ, combinando distintos instrumentos.\n\n- Diseño de indumentaria: una actividad para crear un outfit.\n\n- Diseño de videojuegos: una propuesta en la que el usuario participa del game design de un videojuego inspirado en Galaga.\n\n- Deportes: una actividad interactiva vinculada con esta área profesional.\n\nLa premisa es que cada experiencia sea breve, intuitiva y suficientemente representativa de la actividad profesional que presenta.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución combina realidad aumentada y actividades interactivas para convertir la exploración de vocaciones en una experiencia participativa.\n\nEl recorrido comienza cuando el adolescente escanea un código QR con una tablet. Cada código está asociado a una profesión y permite acceder directamente a su actividad.\n\nUna vez dentro, el visitante interactúa con una propuesta lúdica relacionada con ese campo laboral. En lugar de limitarse a leer sobre una profesión, puede experimentar una pequeña parte de lo que implica trabajar en ella.\n\nLas actividades están pensadas para completarse en pocos minutos, favoreciendo una exploración ágil de las distintas vocaciones.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/vocaciones/2.jpg",
+                  "alt": "",
+                  "caption": ""
+                },
+                {
+                  "type": "image",
+                  "image": "images/projects/vocaciones/3.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "La dirección visual utiliza una estética de collage, colorida y juvenil, con fotografías y elementos gráficos superpuestos.\n\nLa composición tiene una lógica 2.5D: combina imágenes y recursos visuales en capas para construir una experiencia con profundidad, sin recurrir a escenarios tridimensionales tradicionales.\n\nLas interfaces están diseñadas para tablets y utilizan interacciones táctiles que permiten seleccionar, combinar y manipular elementos.\n\nCada actividad tiene su propia dinámica, pero todas mantienen una lógica de interacción accesible y directa, pensada para que los adolescentes puedan experimentar distintas vocaciones sin necesitar instrucciones complejas.",
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "src": "images/projects/vocaciones/8.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/vocaciones/5.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/vocaciones/6.PNG",
+                      "alt": "",
+                      "caption": ""
+                    },
+                    {
+                      "src": "images/projects/vocaciones/7.PNG",
+                      "alt": "",
+                      "caption": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "Vocaciones funciona como una instalación interactiva temporal en Tecnópolis durante 2021.\n\nLa experiencia recibe una buena participación de adolescentes, que pueden recorrer las distintas propuestas y descubrir diferentes campos profesionales a través de actividades prácticas.\n\nMi participación incluye el diseño de las experiencias y los ajustes realizados durante la instalación para pulir su funcionamiento en el espacio físico.\n\nNo cuento con métricas de participación ni resultados cuantitativos, pero la propuesta logra llevar la orientación vocacional a un formato interactivo y accesible para su público.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Vocaciones es una oportunidad para explorar las posibilidades de la realidad aumentada aplicada a experiencias educativas.\n\nEl proyecto me permite trabajar en la intersección entre diseño multimedia, interfaces e interacción física, pensando cómo una tecnología puede convertirse en una herramienta para aprender y descubrir nuevas posibilidades.\n\nTambién me interesa especialmente cómo el juego puede transformar contenidos informativos en experiencias más participativas, capaces de despertar curiosidad por mundos que los adolescentes todavía están empezando a explorar.",
+              "blocks": [
+                {
+                  "type": "image",
+                  "image": "images/projects/vocaciones/4.PNG",
+                  "alt": "",
+                  "caption": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "wild",
+    "name": "EXPERIMENTOS",
+    "subtitle": "",
+    "desc": "",
+    "color": "#f2d66d",
+    "ink": "#24200f",
+    "image": "images/experimentos_closed.png",
+    "openImage": "images/experimentos_open.png",
+    "symbol": "✴",
+    "cards": [
+      {
+        "id": "navidad",
+        "title": "Navidad",
+        "kind": "",
+        "year": "2025",
+        "tag": "EXPERIMENTAL",
+        "desc": "Una experiencia web navideña que convirtió cartas digitales en intercambios personales.",
+        "visual": "linear-gradient(120deg,#ff9b83,#e8c7f2 48%,#a5d8e6)",
+        "ink": "#4d305d",
+        "mark": "V",
+        "detail": "Exploraciones de identidad, composición, tipografía, color y sistemas gráficos.",
+        "role": "Art direction · Graphic design - Code",
+        "status": "",
+        "caseStudy": {
+          "role": "Art direction · Graphic design - Code",
+          "year": "2025",
+          "status": "",
+          "duration": "",
+          "team": "",
+          "platform": "",
+          "disciplines": "",
+          "heroImage": "images/projects/navidark/2.PNG",
+          "heroAlt": "",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "Overview",
+              "intro": "Letters to Santa fue un experimento web interactivo creado para Navidad. La propuesta invitaba a personas desconocidas a escribir una carta a Papá Noel y recibir una respuesta personalizada por email.\n\nEl sitio simulaba una carta navideña sobre la que los visitantes podían escribir sus deseos, pensamientos y reflexiones. Cada envío se almacenaba automáticamente en una planilla de Google Sheets y luego recibía una respuesta escrita desde la perspectiva de Papá Noel.\n\nEl proyecto combinó diseño web, programación, automatización y escritura para crear una experiencia digital participativa.",
+              "blocks": []
+            },
+            {
+              "id": "challenge",
+              "title": "The challenge",
+              "intro": "La idea era crear algo especial para Navidad: una experiencia sencilla que invitara a las personas a participar y que tuviera un resultado que fuera más allá de completar un formulario.\n\nEl desafío consistía en transformar una interacción digital muy simple —escribir una carta— en un intercambio personal y significativo.\n\nLa experiencia debía sentirse como una carta real a Papá Noel, conservar cierta magia y permitir gestionar las participaciones de manera práctica, sin necesidad de desarrollar una plataforma compleja.",
+              "blocks": []
+            },
+            {
+              "id": "research",
+              "title": "Research & discovery",
+              "intro": "El proyecto surgió de una idea propia, sin partir de referencias o investigaciones formales.\n\nLa inspiración fue la tradición de escribirle cartas a Papá Noel, reinterpretada en formato digital.\n\nLa propuesta buscaba recuperar ese gesto de escribirle a alguien que representa la magia de la Navidad, pero con un giro: en lugar de centrarse exclusivamente en los regalos materiales, las respuestas invitaban a reflexionar sobre el cariño, los vínculos y las personas importantes en nuestras vidas.\n\nLa difusión se realizó a través de redes sociales, invitando a personas desconocidas a participar.",
+              "blocks": []
+            },
+            {
+              "id": "solution",
+              "title": "The solution",
+              "intro": "La solución fue un sitio web sencillo con un formulario diseñado visualmente como una carta de papel.\n\nEl recorrido era directo:\n\n- El visitante ingresaba al sitio.\n\n- Completaba su nombre, email y carta para Papá Noel.\n\n- Al enviar el formulario, recibía una confirmación en pantalla.\n\n- La información se almacenaba automáticamente en una planilla de Google Sheets.\n\n- Cada carta recibía una respuesta personalizada desde la perspectiva de Papá Noel.\n\n- La respuesta se enviaba por email.\n\n- Las respuestas se redactaban con asistencia de inteligencia artificial y eran revisadas por una persona antes de enviarse manualmente.\n\nEl tono buscaba ser mágico y afectuoso, con mensajes que pusieran en valor los vínculos y el cariño.",
+              "blocks": []
+            },
+            {
+              "id": "design-process",
+              "title": "Design process",
+              "intro": "El proyecto fue desarrollado de manera integral, desde la idea inicial hasta la programación y publicación del sitio.\n\nDiseñé la identidad visual y la interfaz web, utilizando la metáfora de una carta navideña como elemento central de la experiencia.\n\nLuego desarrollé el sitio con HTML, CSS y JavaScript. Para gestionar las participaciones, utilicé Google Apps Script, que conectaba el formulario con una planilla de Google Sheets y almacenaba automáticamente los datos recibidos.\n\nEl sitio también contemplaba una versión responsive para que las personas pudieran participar desde distintos dispositivos.\n\nLa gestión de las respuestas combinaba herramientas de IA con intervención humana: cada mensaje era revisado antes de enviarse por email.",
+              "blocks": []
+            },
+            {
+              "id": "final-design",
+              "title": "Final design",
+              "intro": "El resultado fue una experiencia web ilustrada, con una estética mágica y de cuento.\n\nEl formulario tenía la apariencia de una carta navideña, reforzando la conexión con la tradición que inspiraba el proyecto.\n\nLa interfaz priorizaba la simplicidad: completar los datos, escribir la carta y enviarla.\n\nDetrás de esa experiencia visual sencilla funcionaba un pequeño sistema que conectaba el formulario con Google Sheets, permitiendo organizar las participaciones sin intervención manual en la recopilación de los datos.\n\nLa respuesta llegaba por email, con un formato de texto que conservaba el tono personal y afectuoso de Papá Noel.",
+              "blocks": [
+                {
+                  "type": "fullWidth",
+                  "image": "images/projects/navidark/1.PNG",
+                  "alt": "",
+                  "caption": "[Agregar pieza final]"
+                }
+              ]
+            },
+            {
+              "id": "results",
+              "title": "Results & impact",
+              "intro": "La experiencia se publicó durante una campaña navideña y recibió 50 cartas de personas que llegaron al sitio a través de redes sociales.\n\nUno de los resultados más interesantes ocurrió después del envío de las respuestas: algunas personas contestaron nuevamente los emails con mensajes positivos y agradecimientos.\n\nEsas reacciones mostraron que una experiencia digital muy sencilla podía generar una conexión emocional inesperada.\n\nEl proyecto no contaba con métricas formales de impacto, pero las respuestas recibidas fueron una señal cualitativa de que la propuesta había logrado conmover a algunos de sus participantes.",
+              "blocks": []
+            },
+            {
+              "id": "reflection",
+              "title": "Reflection",
+              "intro": "Este experimento fue una oportunidad para aprender y experimentar con programación, automatizaciones e integración de herramientas.\n\nMe permitió comprobar que no siempre hace falta desarrollar un producto digital complejo para crear una experiencia interesante.\n\nA través de una interfaz sencilla, un formulario y una pequeña automatización, fue posible construir una dinámica participativa que conectó a personas desconocidas mediante un intercambio personal.\n\nTambién fue una experiencia para explorar cómo el diseño y la tecnología pueden ponerse al servicio de una idea creativa, sin perder de vista el componente humano.",
+              "blocks": []
+            }
+          ],
+          "backgroundColor": "#a9315e"
+        },
+        "image": "images/projects/navidark/3.PNG"
+      }
+    ]
+  }
+]

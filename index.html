@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#00ad60" />
+    <title data-es="Brenda Burgoa — Portfolio" data-en="Brenda Burgoa — Portfolio">Brenda Burgoa — Portfolio</title>
+    <link rel="icon" href="images/favicon_io/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="images/favicon_io/apple-touch-icon.png" />
+    <link rel="manifest" href="images/favicon_io/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="cloud-layer" aria-hidden="true">
+      <svg class="cloud cloud--one" viewBox="0 0 220 110"><path d="M25 82C12 82 4 73 4 61C4 49 13 40 27 38C30 20 45 8 63 8C77 8 90 16 97 28C103 14 117 6 132 8C149 9 161 22 163 39C178 36 193 45 197 59C202 75 190 87 174 88C162 89 155 84 145 84C134 84 127 92 114 92C101 92 94 84 82 84C70 84 64 92 51 92C39 92 31 88 25 82Z" /></svg>
+      <svg class="cloud cloud--two" viewBox="0 0 220 110"><path d="M28 78C12 78 2 68 2 53C2 39 13 28 28 28C33 13 47 3 63 3C81 3 95 15 99 32C105 23 115 18 126 18C142 18 155 29 157 45C162 42 167 41 173 41C191 41 205 54 205 70C205 87 192 98 173 98C157 102 146 91 130 91C114 91 108 103 91 103C74 103 64 91 48 91C39 91 33 84 28 78Z" /></svg>
+      <svg class="cloud cloud--three" viewBox="0 0 230 110"><path d="M27 81C12 81 2 71 2 57C2 44 12 33 26 32C27 15 40 2 57 2C69 2 79 9 84 19C90 8 102 1 115 1C133 1 147 15 148 33C153 30 159 28 165 28C182 28 195 40 195 56C195 73 182 85 164 85C147 95 137 88 122 90C104 93 98 101 81 100C65 99 53 89 40 89C34 88 30 85 27 81Z" /></svg>
+      <svg class="cloud cloud--four" viewBox="0 0 250 110"><path d="M25 79C11 79 2 70 2 57C2 43 12 33 27 32C31 15 45 4 62 4C75 4 86 11 92 22C98 15 107 11 117 11C134 11 148 24 149 41C154 38 160 37 166 37C183 37 196 49 196 64C196 80 183 91 165 91C150 101 141 88 126 88C111 88 103 100 87 100C69 100 61 88 45 89C36 89 29 84 25 79Z" /></svg>
+    </div>
+    <header class="topbar">
+      <a class="brand" href="#" id="home-link">BB</a>
+      <nav class="social-links" aria-label="Redes sociales" data-es-aria-label="Redes sociales" data-en-aria-label="Social media">
+        <a
+          class="social-link"
+          href="https://www.instagram.com/brendalaminina"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Instagram de Brenda Burgoa"
+          data-es-aria-label="Instagram de Brenda Burgoa"
+          data-en-aria-label="Brenda Burgoa on Instagram"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle class="social-icon-dot" cx="17.5" cy="6.5" r="1" />
+          </svg>
+        </a>
+        <a
+          class="social-link"
+          href="https://www.linkedin.com/in/brenda-burgoa/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="LinkedIn de Brenda Burgoa"
+          data-es-aria-label="LinkedIn de Brenda Burgoa"
+          data-en-aria-label="Brenda Burgoa on LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path
+              class="social-icon-mark"
+              d="M7 10h2.5v8H7zm1.25-1.1a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9ZM11 10h2.4v1.1c.5-.8 1.3-1.3 2.5-1.3 2.5 0 3.1 1.6 3.1 3.8V18h-2.5v-3.9c0-.9 0-2-1.3-2-1.4 0-1.6 1-1.6 1.9V18H11z"
+            />
+          </svg>
+        </a>
+      </nav>
+      <div class="language-control">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to English">EN</button>
+        <span class="language-status" id="language-status" role="status" aria-live="polite" hidden></span>
+      </div>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <script src="app.js"></script>
+  </body>
+</html>
