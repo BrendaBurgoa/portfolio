@@ -321,7 +321,7 @@
           ],
           "backgroundColor": "#27337d"
         },
-        "image": "images/projects/fulbo/1.png",
+        "image": "images/projects/fulbo/hero.png",
         "imageAlt": "fulbo stars"
       },
       {
@@ -1272,7 +1272,7 @@
               "blocks": [
                 {
                   "type": "image",
-                  "image": "images/projects/Fancontrolle/13.PNG",
+                  "image": "images/projects/Fancontrolle/13.png",
                   "alt": "",
                   "caption": ""
                 }
@@ -1281,7 +1281,7 @@
           ],
           "backgroundColor": "#000018"
         },
-        "image": "images/projects/Fancontrolle/13.PNG"
+        "image": "images/projects/Fancontrolle/13.png"
       },
       {
         "id": "web",
